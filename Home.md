@@ -13,7 +13,8 @@ The AddressEntry class stores our address information, containing strings for fi
 
 The menu class is an excessive piece with functions for printing out a menu and manual addition of new AddressEntries.
 
-# Section B: JavaDoc URL: https://optionalinformation.github.io/401Project1/
+# Section B: 
+JavaDoc URL: https://optionalinformation.github.io/401Project1/
 
 # Section C: UML/Design: contains the following
 C.1) UML Class Hierarchy Diagram: showing Hierarchy and Cardinality and Object Associations for this project.
