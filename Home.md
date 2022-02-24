@@ -1,6 +1,4 @@
-```
-# +A: Description
-```
+# A: Description
 ## A.1)State of System:
 This is an address book / personnel saving program. It can read in data from a file, add entries manually, delete entries, and search by last name. It does not have a method for saving changes to the address book - you will have to keep the program running forever.
 
@@ -23,13 +21,20 @@ C.1) UML Class Hierarchy Diagram: showing Hierarchy and Cardinality and Object A
 
 # Section D: Working Screenshots: 
 ## D.1) Work Instance 1: Read in entries from data file followed by listing.
-![](https://ibb.co/Jt3Dr3B)
+![](https://i.ibb.co/6bdxvQR/D1.png)
 
 ## D.2) Work Instance 2: immediately following D.1 do an addition of new AddressEntry object followed by a listing.
 
+![](https://i.ibb.co/thCy7GT/D2.png)
+
 ## D.3) Work Instance 3: immediately following D.2 do a removal of a entry followed by a listing.
 
+![](https://i.ibb.co/YBG99KF/D3.png)
+
 ## D.4) Work Instance 4: immediately following D.3 do a find using input that should retrieve at least one entry. Now do a find using input that should retrieve no entries.
+
+![](https://i.ibb.co/Fh81Swd/D41.png)
+![](https://i.ibb.co/qjJTmJy/D42.png)
 
 Section E: Commit Hisotry Screen shots showing the GitHub repository commits, Show Code tree
 
