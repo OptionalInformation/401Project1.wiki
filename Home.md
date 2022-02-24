@@ -17,7 +17,9 @@ The menu class is an excessive piece with functions for printing out a menu and 
 JavaDoc URL: https://optionalinformation.github.io/401Project1/
 
 # Section C: UML/Design: contains the following
-C.1) UML Class Hierarchy Diagram: showing Hierarchy and Cardinality and Object Associations for this project.
+C.1) UML Class Hierarchy Diagram:
+
+![](https://i.ibb.co/VCxw176/Untitled.png)
 
 # Section D: Working Screenshots: 
 ## D.1) Work Instance 1: Read in entries from data file followed by listing.
