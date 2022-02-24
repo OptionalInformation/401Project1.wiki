@@ -21,6 +21,7 @@ C.1) UML Class Hierarchy Diagram: showing Hierarchy and Cardinality and Object A
 
 # Section D: Working Screenshots: 
 ## D.1) Work Instance 1: Read in entries from data file followed by listing.
+![](https://ibb.co/Jt3Dr3B)
 
 ## D.2) Work Instance 2: immediately following D.1 do an addition of new AddressEntry object followed by a listing.
 
