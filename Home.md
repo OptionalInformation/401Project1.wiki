@@ -13,8 +13,7 @@ The AddressEntry class stores our address information, containing strings for fi
 
 The menu class is an excessive piece with functions for printing out a menu and manual addition of new AddressEntries.
 
-
-# Section B: JavaDoc URL: Posting of JavaDoc code to your server account. Turn in URL to website. Every class, its variables and methods MUST be documented/described --not just listed.
+# Section B: JavaDoc URL: https://optionalinformation.github.io/401Project1/
 
 # Section C: UML/Design: contains the following
 C.1) UML Class Hierarchy Diagram: showing Hierarchy and Cardinality and Object Associations for this project.
@@ -36,7 +35,7 @@ C.1) UML Class Hierarchy Diagram: showing Hierarchy and Cardinality and Object A
 ![](https://i.ibb.co/Fh81Swd/D41.png)
 ![](https://i.ibb.co/qjJTmJy/D42.png)
 
-Section E: Commit Hisotry Screen shots showing the GitHub repository commits, Show Code tree
+Section E: Commit History Screen shots showing the GitHub repository commits, Show Code tree
 
 Section F: https://www.youtube.com/watch?v=GdgR2qY3JSc
 
